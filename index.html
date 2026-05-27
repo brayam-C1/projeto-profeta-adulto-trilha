@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Profetas da Chuva - Trilha Infantil</title>
+                <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+                <!-- Tela Inicial -->
+                <div id="intro-screen" class="screen visible">
+                                <div class="intro-content">
+                                                <h1>🌧️ Profetas da Chuva 🌵</h1>
+                                                <button id="start-btn">Entrar na Trilha</button>
+                                </div>
+                </div>
+
+                <!-- Jogo -->
+                <div id="game-container" class="screen hidden">
+
+                                <div id="background"></div>
+
+                                <!-- Trilha -->
+                                <div id="trail">
+                                                <div id="trail-path"></div>
+                                                <div id="player-marker">🌵</div>
+                                </div>
+
+                                <!-- Personagem -->
+                                <div id="character">
+                                                <img id="character-img" src="assets/neutro.png" alt="Personagem">
+                                </div>
+
+                                <!-- Pergunta -->
+                                <div id="speech-box">
+                                                <p id="question-text">Carregando...</p>
+                                </div>
+
+                                <!-- Botões -->
+                                <div id="buttons">
+                                                <button id="btn-yes">✔ Verdadeiro</button>
+                                                <button id="btn-no">✖ Falso</button>
+                                </div>
+
+                                <!-- HUD -->
+                                <div id="hud">
+                                                <div id="score">Pontuação: 0</div>
+                                                <div id="level">Fase: 1</div>
+                                                <div id="progress">Progresso: 0/20</div>
+                                </div>
+
+                                <div id="rain-container"></div>
+                </div>
+
+                <!-- Tela Final -->
+                <div id="end-screen" class="screen hidden">
+                                <div class="end-content">
+                                                <h2>🎉 Você terminou a trilha!</h2>
+                                                <p id="final-score">Pontuação Final: 0</p>
+                                                <button id="restart-btn">Jogar Novamente</button>
+                                </div>
+                </div>
+
+                <script src="script.js"></script>
+</body>
+
+</html>
